@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Friends & Family Bake - Marketing Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue:wght@400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Language Toggle -->
+    <div class="language-toggle">
+        <button id="lang-en" class="active" onclick="setLanguage('en')">English</button>
+        <button id="lang-fil" onclick="setLanguage('fil')">Filipino</button>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h1 class="double-delight">Friends & Family Bake</h1>
+                <p class="tagline" data-en="Together, We can bake this world a better place" data-fil="Sama-sama, maaari nating gawing mas magandang lugar ang mundong ito">Together, We can bake this world a better place</p>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" data-en="Home" data-fil="Home">Home</a></li>
+                <li><a href="#about" data-en="About Me" data-fil="Tungkol sa Amin">About Me</a></li>
+                <li><a href="#work" data-en="Products" data-fil="Mga Produkto">Products</a></li>
+                <li><a href="#video" data-en="Our Story" data-fil="Ang Aming Kwento">Our Story</a></li>
+                <li><a href="#testimonials" data-en="Testimonials" data-fil="Mga Testimonial">Testimonials</a></li>
+                <li><a href="#contact" data-en="Contact" data-fil="Makipag-ugnayan">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          
+            <h2 class="double-delight" data-en="Friends & Family Bake" data-fil="Friends & Family Bake">Friends & Family Bake</h2>
+            <p data-en="Authentic Filipino & Western Baked Goods | Victoria, BC, Canada" data-fil="Tunay na Filipino at Western Baked Goods | Victoria, BC, Canada">Authentic Filipino & Western Baked Goods | Victoria, BC, Canada</p>
+            <div class="hero-buttons">
+                <a href="#about" class="cta-button" data-en="Explore Portfolio" data-fil="I-explore ang Portfolio">Explore Portfolio</a>
+                <a href="#order" class="cta-button order-button" data-en="Order on Uber Eats" data-fil="Mag-order sa Uber Eats">Order on Uber Eats</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title" data-en="About Friends & Family Bake" data-fil="Tungkol sa Friends & Family Bake">About Friends & Family Bake</h2>
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="assets/images/bakery-interior.jpg" alt="Friends & Family Bake Interior">
+                </div>
+                <div class="about-text">
+                    <h3 data-en="Our Story" data-fil="Ang Aming Kwento">Our Story</h3>
+                    <p data-en="Friends & Family Bake is a locally owned, VIHA-approved bakery located in the heart of Victoria's historic Chinatown at Fan Tan Alley. What started as a passion project with support from friends and community has grown into a beloved destination for authentic Filipino breads and Western baked goods." data-fil="Ang Friends & Family Bake ay isang lokal na pagmamay-ari, VIHA-approved na bakery na matatagpuan sa puso ng makasaysayang Chinatown ng Victoria sa Fan Tan Alley. Ang nagsimula bilang passion project na may suporta mula sa mga kaibigan at komunidad ay lumago bilang minamahal na destinasyon para sa authentic na Filipino bread at Western baked goods.">
+                        Friends & Family Bake is a locally owned, VIHA-approved bakery located in the heart of Victoria's historic Chinatown at Fan Tan Alley. What started as a passion project with support from friends and community has grown into a beloved destination for authentic Filipino breads and Western baked goods.
+                    </p>
+                    
+                    <h3 data-en="Our Mission" data-fil="Ang Aming Misyon">Our Mission</h3>
+                    <p data-en="Together, We can bake this world a better place. We donate a portion of our proceeds to the Zoe Children's Home Foundation in the Philippines to support children's education and needs. Every purchase helps make a difference." data-fil="Sama-sama, maaari nating gawing mas magandang lugar ang mundong ito. Nag-donate kami ng bahagi ng aming kita sa Zoe Children's Home Foundation sa Pilipinas upang suportahan ang edukasyon at pangangailangan ng mga bata. Ang bawat pagbili ay tumutulong na gumawa ng pagkakaiba.">
+                        Together, We can bake this world a better place. We donate a portion of our proceeds to the Zoe Children's Home Foundation in the Philippines to support children's education and needs. Every purchase helps make a difference.
+                    </p>
+
+                    <div class="stats">
+                        <div class="stat-item">
+                            <h4>4.9/5</h4>
+                            <p data-en="Rating on Yelp" data-fil="Rating sa Yelp">Rating on Yelp</p>
+                        </div>
+                        <div class="stat-item">
+                            <h4>1000+</h4>
+                            <p data-en="Instagram Followers" data-fil="Instagram Followers">Instagram Followers</p>
+                        </div>
+                        <div class="stat-item">
+                            <h4>5.0/5</h4>
+                            <p data-en="TripAdvisor Rating" data-fil="Rating sa TripAdvisor">TripAdvisor Rating</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Section -->
+    <section id="video" class="video-section">
+        <div class="container">
+            <h2 class="section-title" data-en="2 x 1 meal deal" data-fil="2 x 1 Meal Deal">2 x 1 Meal Deal</h2>
+            <div class="video-container">
+                <video controls poster="assets/images/bakery-main.jpg">
+                    <source src="assets/video.mp4" type="video/mp4">
+                    <p data-en="Your browser does not support the video tag." data-fil="Hindi sinusuportahan ng inyong browser ang video tag.">Your browser does not support the video tag.</p>
+                </video>
+            </div>
+        </div>
+    </section>
+
+    <!-- Order Section -->
+    <section id="order" class="order-section">
+        <div class="container">
+            <h2 class="section-title" data-en="Order Now" data-fil="Mag-order Ngayon">Order Now</h2>
+            <p class="section-subtitle" data-en="Get our delicious baked goods delivered to your door" data-fil="Makakuha ng aming masasarap na baked goods na ideliber sa inyong pinto">Get our delicious baked goods delivered to your door</p>
+            <div class="order-options">
+                <a href="https://www.ubereats.com/ca/store/friends-%26-family-bake/placeholder" target="_blank" class="uber-button">
+                    <div class="uber-icon">🚗</div>
+                    <div>
+                        <h3 data-en="Order on Uber Eats" data-fil="Mag-order sa Uber Eats">Order on Uber Eats</h3>
+                        <p data-en="Fast delivery to Victoria, BC" data-fil="Mabilis na delivery sa Victoria, BC">Fast delivery to Victoria, BC</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Examples of Work Section -->
+    <section id="work" class="work">
+        <div class="container">
+            <h2 class="section-title" data-en=" Our Journey & Core Values" data-fil="Ang Aming Paglalakbay at Mga Pangunahing Halaga">Our Journey & Core Values</h2>
+            <p class="section-subtitle" data-en="Our brand identity, products, and marketing initiatives" data-fil="Ang aming pagkakakilanlan ng tatak, mga produkto, at mga inisyatibo sa marketing">Our brand identity, products, and marketing initiatives</p>
+            
+            <div class="work-grid">
+                <!-- Product Showcase -->
+                <div class="work-item">
+                    <img src="assets/images/products-1.jpg" alt="Filipino Specialty Products">
+                    <div class="work-overlay">
+                        <h3 data-en="Filipino Specialties" data-fil="Mga Specialty na Filipino">Filipino Specialties</h3>
+                        <p data-en="Authentic ube ensaymada, pan de sal, and traditional Filipino pastries" data-fil="Tunay na ube ensaymada, pan de sal, at tradisyonal na Filipino pastries">Authentic ube ensaymada, pan de sal, and traditional Filipino pastries</p>
+                    </div>
+                </div>
+
+                <div class="work-item">
+                    <img src="assets/images/products-2.jpg" alt="Western Baked Goods">
+                    <div class="work-overlay">
+                        <h3 data-en="Western Favorites" data-fil="Paboritong Western">Western Favorites</h3>
+                        <p data-en="Cinnamon rolls, Nutella rolls, donuts, cookies, and artisan cakes" data-fil="Cinnamon rolls, Nutella rolls, donuts, cookies, at artisan cakes">Cinnamon rolls, Nutella rolls, donuts, cookies, and artisan cakes</p>
+                    </div>
+                </div>
+
+                <div class="work-item">
+                    <img src="assets/images/bakery-main.jpg" alt="Social Media Marketing">
+                    <div class="work-overlay">
+                        <h3 data-en="Social Media Presence" data-fil="Presensya sa Social Media">Social Media Presence</h3>
+                        <p data-en="Active Instagram @friendsfamilybake.canada with 1000+ engaged followers" data-fil="Aktibong Instagram @friendsfamilybake.canada na may 1000+ engaged followers">Active Instagram @friendsfamilybake.canada with 1000+ engaged followers</p>
+                    </div>
+                </div>
+
+                <!-- Marketing Initiatives -->
+                <div class="work-item feature-card">
+                    <div class="feature-content">
+                        <div class="icon brand-logo">F&F</div>
+                        <h3 data-en="Sustainability Initiative" data-fil="Sustainability Initiative">Sustainability Initiative</h3>
+                        <p data-en="Partner with Too Good To Go to reduce food waste. Magic bags available for $6.99." data-fil="Partner sa Too Good To Go upang bawasan ang food waste. Magic bags available for $6.99.">Partner with Too Good To Go to reduce food waste. Magic bags available for $6.99.</p>
+                    </div>
+                </div>
+
+                <div class="work-item feature-card">
+                    <div class="feature-content">
+                        <div class="icon">❤️</div>
+                        <h3 data-en="Community Giving" data-fil="Pagbibigay sa Komunidad">Community Giving</h3>
+                        <p data-en="Donations to Zoe Children's Home Foundation supporting education in the Philippines" data-fil="Mga donasyon sa Zoe Children's Home Foundation na sumusuporta sa edukasyon sa Pilipinas">Donations to Zoe Children's Home Foundation supporting education in the Philippines</p>
+                    </div>
+                </div>
+
+                <div class="work-item feature-card">
+                    <div class="feature-content">
+                        <div class="icon">📍</div>
+                        <h3 data-en="Local Tourism Partner" data-fil="Local Tourism Partner">Local Tourism Partner</h3>
+                        <p data-en="Featured on Tourism Victoria as a must-visit bakery destination" data-fil="Naitampok sa Tourism Victoria bilang must-visit bakery destination">Featured on Tourism Victoria as a must-visit bakery destination</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Brand Colors & Identity -->
+            <div class="brand-section">
+                <h3 data-en="Brand Identity" data-fil="Brand Identity">Brand Identity</h3>
+                <div class="brand-colors">
+                    <div class="color-box" style="background-color: #421c8f;">
+                        <span data-en="" data-fil=""><div class="icon">📍</div></span>
+                    </div>
+                    <div class="color-box" style="background-color: #edbe5b;">
+                        <span data-en="" data-fil=""><div class="icon">📍</div></span>
+                    </div>
+                    <div class="color-box" style="background-color: #3a2e2e;">
+                        <span data-en="" data-fil=""><div class="icon">📍</div></span>
+                    </div>
+                    <div class="color-box" style="background-color: #fdf8f3;">
+                        <span data-en="" data-fil="" style="color: #3a2e2e; text-shadow: none;"><div class="icon">📍</div></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <h2 class="section-title" data-en="What Our Customers Say" data-fil="Ano ang Sinasabi ng Aming mga Customer">What Our Customers Say</h2>
+            
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text" data-en="The ube ensaymada is SOOOOO YUMMY! This place is a hidden gem in Chinatown. The staff is incredibly friendly and explained all the Filipino desserts to us. Highly recommend!" data-fil="Ang ube ensaymada ay SOBRANG SARAP! Ang lugar na ito ay isang nakatagong hiyas sa Chinatown. Ang mga staff ay napakabait at inexplain sa amin ang lahat ng Filipino desserts. Highly recommended!">The ube ensaymada is SOOOOO YUMMY! This place is a hidden gem in Chinatown. The staff is incredibly friendly and explained all the Filipino desserts to us. Highly recommend!</p>
+                    <p class="customer-name">- Sarah M., Yelp</p>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text" data-en="Small Filipino bakery with tasty offerings. The Too Good To Go bags are crazy cheap and such good value. Love supporting a local business that gives back to the community!" data-fil="Maliit na Filipino bakery na may masasarap na alok. Ang Too Good To Go bags ay sobrang mura at sulit. Love kong suportahan ang local business na nagbibigay pabalik sa komunidad!">Small Filipino bakery with tasty offerings. The Too Good To Go bags are crazy cheap and such good value. Love supporting a local business that gives back to the community!</p>
+                    <p class="customer-name">- James T., Reddit</p>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text" data-en="Excellent products and very nice, friendly staff. The location in Fan Tan Alley is charming. The cinnamon rolls are to die for!" data-fil="Excellent na mga produkto at napakabait na staff. Ang location sa Fan Tan Alley ay charming. Ang cinnamon rolls ay nakakamiss!">Excellent products and very nice, friendly staff. The location in Fan Tan Alley is charming. The cinnamon rolls are to die for!</p>
+                    <p class="customer-name">- Emily R., TripAdvisor</p>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text" data-en="A cozy spot with authentic Filipino pastries. The smell alone draws you in! Great prices and the fact that they donate to children's education makes me feel even better about my purchase." data-fil="Isang cozy na lugar na may authentic na Filipino pastries. Ang amoy pa lang ay nakakaakit na! Great prices at ang fact na nag-donate sila para sa children's education ay nakakapagparamdam ng mas mabuti sa akin sa aking purchase.">A cozy spot with authentic Filipino pastries. The smell alone draws you in! Great prices and the fact that they donate to children's education makes me feel even better about my purchase.</p>
+                    <p class="customer-name">- David K., Google Reviews</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title" data-en="Get In Touch" data-fil="Makipag-ugnayan">Get In Touch</h2>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3 data-en="Visit Us" data-fil="Bisitahin Kami">Visit Us</h3>
+                    <div class="info-item">
+                        <span class="icon">📍</span>
+                        <div>
+                            <h4 data-en="Location" data-fil="Lokasyon">Location</h4>
+                            <p>Unit 101, 3 Fan Tan Alley<br>Victoria, BC V8W 3G9<br>Canada</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <span class="icon">📞</span>
+                        <div>
+                            <h4 data-en="Phone" data-fil="Telepono">Phone</h4>
+                            <p>(587) 439-1788</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <span class="icon">✉️</span>
+                        <div>
+                            <h4 data-en="Email" data-fil="Email">Email</h4>
+                            <p>friendsfamilybake@gmail.com</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <span class="icon">🕐</span>
+                        <div>
+                            <h4 data-en="Hours" data-fil="Oras">Hours</h4>
+                            <p data-en="Monday: Closed<br>Tue-Fri: 10:00 AM - 7:00 PM<br>Saturday: 10:00 AM - 7:00 PM<br>Sunday: 11:00 AM - 6:00 PM" data-fil="Lunes: Sarado<br>Martes-Biyernes: 10:00 AM - 7:00 PM<br>Sabado: 10:00 AM - 7:00 PM<br>Linggo: 11:00 AM - 6:00 PM">Monday: Closed<br>Tue-Fri: 10:00 AM - 7:00 PM<br>Saturday: 10:00 AM - 7:00 PM<br>Sunday: 11:00 AM - 6:00 PM</p>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <h4 data-en="Follow Us" data-fil="I-follow Kami">Follow Us</h4>
+                        <a href="https://www.instagram.com/friendsfamilybake.canada/" target="_blank">📷 Instagram</a>
+                        <a href="https://www.facebook.com/p/Friends-Family-Bake-100076261758801/" target="_blank">📘 Facebook</a>
+                    </div>
+                </div>
+
+                <div class="contact-form">
+                    <h3 data-en="Send a Message" data-fil="Magpadala ng Mensahe">Send a Message</h3>
+                    <form id="contactForm">
+                        <input type="text" data-en-placeholder="Name" data-fil-placeholder="Pangalan" placeholder="Name" required>
+                        <input type="email" data-en-placeholder="Email" data-fil-placeholder="Email" placeholder="Email" required>
+                        <input type="text" data-en-placeholder="Subject" data-fil-placeholder="Paksa" placeholder="Subject" required>
+                        <textarea rows="6" data-en-placeholder="Message" data-fil-placeholder="Mensahe" placeholder="Message" required></textarea>
+                        <button type="submit" class="submit-button" data-en="Send Message" data-fil="Ipadala ang Mensahe">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-main">
+                    <p>&copy; 2025 Friends & Family Bake - <span data-en="Marketing & Communications Portfolio" data-fil="Portfolio ng Marketing at Communications">Marketing & Communications Portfolio</span></p>
+                    <p class="tagline-footer" data-en="Together, We can bake this world a better place" data-fil="Sama-sama, maaari nating gawing mas magandang lugar ang mundong ito">Together, We can bake this world a better place</p>
+                </div>
+                <div class="footer-credits">
+                    <p><strong>Created by:</strong> David Villa | Camosun College</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

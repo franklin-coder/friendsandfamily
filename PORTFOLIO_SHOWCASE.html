@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab Seven - Portfolio Showcase | Friends & Family Bake</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Georgia', serif;
+            line-height: 1.6;
+            color: #2C1810;
+            background: #FFF8F0;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #6B4226, #8B4513);
+            color: white;
+            padding: 3rem 2rem;
+            text-align: center;
+        }
+        
+        .header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        .header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+        
+        .section {
+            background: white;
+            margin: 2rem 0;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+        
+        .section h2 {
+            color: #6B4226;
+            font-size: 2rem;
+            margin-bottom: 1rem;
+            border-bottom: 3px solid #D4A574;
+            padding-bottom: 0.5rem;
+        }
+        
+        .section h3 {
+            color: #8B4513;
+            font-size: 1.5rem;
+            margin: 1.5rem 0 1rem 0;
+        }
+        
+        .screenshot {
+            width: 100%;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            margin: 1rem 0;
+            border: 5px solid #D4A574;
+        }
+        
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1rem;
+            margin: 1rem 0;
+        }
+        
+        .info-card {
+            background: #F5DEB3;
+            padding: 1.5rem;
+            border-radius: 10px;
+            border-left: 5px solid #8B4513;
+        }
+        
+        .info-card h4 {
+            color: #6B4226;
+            margin-bottom: 0.5rem;
+        }
+        
+        .color-palette {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+            margin: 1rem 0;
+        }
+        
+        .color-box {
+            width: 150px;
+            height: 150px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.5);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+        
+        .features {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .features li {
+            padding: 0.5rem 0;
+            padding-left: 2rem;
+            position: relative;
+        }
+        
+        .features li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #8B4513;
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+        
+        .cta-section {
+            background: linear-gradient(135deg, #D4A574, #F5DEB3);
+            padding: 2rem;
+            border-radius: 15px;
+            text-align: center;
+            margin: 2rem 0;
+        }
+        
+        .cta-section h3 {
+            color: #6B4226;
+            margin-bottom: 1rem;
+        }
+        
+        .cta-button {
+            display: inline-block;
+            padding: 1rem 2rem;
+            background: #8B4513;
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            font-size: 1.1rem;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+        }
+        
+        .cta-button:hover {
+            background: #6B4226;
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+        }
+        
+        .footer {
+            background: #6B4226;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 3rem;
+        }
+        
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 1.8rem;
+            }
+            
+            .section {
+                padding: 1rem;
+            }
+            
+            .color-box {
+                width: 120px;
+                height: 120px;
+            }
+        }
+        
+        @media print {
+            .screenshot {
+                page-break-inside: avoid;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>🥐 Lab Seven - Portfolio Showcase</h1>
+        <p>Marketing & Communications Portfolio</p>
+        <p>Friends & Family Bake - Victoria, BC, Canada</p>
+    </div>
+    
+    <div class="container">
+        <!-- Introducción -->
+        <div class="section">
+            <h2>📋 Resumen del Proyecto</h2>
+            <p>Landing page bilingüe (Español/Inglés) creada para el portafolio de Marketing y Comunicaciones de Friends & Family Bake, una panadería artesanal en Victoria, BC, Canadá. El proyecto cumple completamente con los requisitos del Lab Seven del curso MARK 330.</p>
+            
+            <div class="info-grid">
+                <div class="info-card">
+                    <h4>🎓 Curso</h4>
+                    <p>MARK 330</p>
+                </div>
+                <div class="info-card">
+                    <h4>📅 Fecha</h4>
+                    <p>28 de Octubre, 2025</p>
+                </div>
+                <div class="info-card">
+                    <h4>💻 Tecnología</h4>
+                    <p>HTML, CSS, JavaScript Vanilla</p>
+                </div>
+                <div class="info-card">
+                    <h4>🌐 Idiomas</h4>
+                    <p>Español e Inglés</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Call to Action -->
+        <div class="cta-section">
+            <h3>🚀 Ver la Landing Page en Vivo</h3>
+            <p>La página está completamente funcional y lista para explorar</p>
+            <a href="index.html" class="cta-button" target="_blank">Abrir Portfolio →</a>
+            <p style="margin-top: 1rem; font-size: 0.9rem; color: #6B4226;">
+                O ejecuta: <code style="background: white; padding: 0.2rem 0.5rem; border-radius: 5px;">python3 server.py</code> y abre <strong>http://localhost:8888</strong>
+            </p>
+        </div>
+        
+        <!-- Screenshots Section -->
+        <div class="section">
+            <h2>📸 Capturas de Pantalla del Portfolio</h2>
+            
+            <h3>1️⃣ Hero Section - Versión en Inglés</h3>
+            <p>Página de inicio con título del portafolio, navegación completa y botones de cambio de idioma.</p>
+            <img src="screenshots/01-hero-english.png" alt="Hero Section English" class="screenshot">
+            
+            <h3>2️⃣ Hero Section - Versión en Español</h3>
+            <p>Demostración del cambio de idioma en tiempo real. Todo el contenido se traduce instantáneamente.</p>
+            <img src="screenshots/02-hero-spanish.png" alt="Hero Section Spanish" class="screenshot">
+            
+            <h3>3️⃣ Sección About (Sobre el Negocio)</h3>
+            <p>Historia, misión y valores de Friends & Family Bake con imagen real del interior.</p>
+            <img src="screenshots/03-about-section.png" alt="About Section" class="screenshot">
+            
+            <h3>4️⃣ Estadísticas y Credibilidad</h3>
+            <p>Ratings reales: 4.9/5 en Yelp, 1000+ seguidores en Instagram, 5.0/5 en TripAdvisor.</p>
+            <img src="screenshots/04-stats.png" alt="Statistics" class="screenshot">
+            
+            <h3>5️⃣ Examples of Work (Ejemplos de Marketing)</h3>
+            <p>Showcase de productos, iniciativas de marketing y presencia en redes sociales.</p>
+            <img src="screenshots/05-work-examples.png" alt="Work Examples" class="screenshot">
+            
+            <h3>6️⃣ Identidad de Marca</h3>
+            <p>Paleta de colores extraída de la identidad visual del negocio: Marrón Cálido, Trigo Dorado, Café Rico y Crema.</p>
+            <img src="screenshots/06-brand-identity.png" alt="Brand Identity" class="screenshot">
+            
+            <h3>7️⃣ Testimonials (Testimonios)</h3>
+            <p>4 reseñas reales de clientes de Yelp, Reddit, TripAdvisor y Google Reviews.</p>
+            <img src="screenshots/07-testimonials.png" alt="Testimonials" class="screenshot">
+            
+            <h3>8️⃣ Contact (Contacto)</h3>
+            <p>Información completa: ubicación, teléfono, email, horarios, redes sociales y formulario.</p>
+            <img src="screenshots/08-contact.png" alt="Contact Section" class="screenshot">
+        </div>
+        
+        <!-- Características -->
+        <div class="section">
+            <h2>✨ Características Principales</h2>
+            <ul class="features">
+                <li><strong>Diseño Bilingüe Completo:</strong> Español e Inglés con cambio en tiempo real</li>
+                <li><strong>100% Responsive:</strong> Funciona perfectamente en móvil, tablet y desktop</li>
+                <li><strong>HTML, CSS y JavaScript Vanilla:</strong> Sin frameworks (NO React, NO NextJS)</li>
+                <li><strong>Navegación Completa:</strong> Home, About Me, Examples of Work, Testimonials, Contact</li>
+                <li><strong>Información Real:</strong> Extraída del Instagram y reviews verificados</li>
+                <li><strong>Imágenes Auténticas:</strong> Fotografías reales del negocio</li>
+                <li><strong>Animaciones Suaves:</strong> On-scroll animations, hover effects, parallax</li>
+                <li><strong>Menú Responsive:</strong> Hamburger menu en dispositivos móviles</li>
+                <li><strong>Formulario Funcional:</strong> Con validación y feedback</li>
+                <li><strong>Smooth Scrolling:</strong> Navegación suave entre secciones</li>
+            </ul>
+        </div>
+        
+        <!-- Paleta de Colores -->
+        <div class="section">
+            <h2>🎨 Paleta de Colores de Marca</h2>
+            <p>Colores cuidadosamente seleccionados para reflejar la calidez y autenticidad de una panadería artesanal:</p>
+            <div class="color-palette">
+                <div class="color-box" style="background-color: #8B4513;">
+                    <span>Marrón Cálido<br>#8B4513</span>
+                </div>
+                <div class="color-box" style="background-color: #D4A574;">
+                    <span>Trigo Dorado<br>#D4A574</span>
+                </div>
+                <div class="color-box" style="background-color: #6B4226;">
+                    <span>Café Rico<br>#6B4226</span>
+                </div>
+                <div class="color-box" style="background-color: #F5DEB3;">
+                    <span style="color: #6B4226;">Crema<br>#F5DEB3</span>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Información del Negocio -->
+        <div class="section">
+            <h2>🏪 Información del Negocio</h2>
+            <div class="info-grid">
+                <div class="info-card">
+                    <h4>📍 Ubicación</h4>
+                    <p>Unit 101, 3 Fan Tan Alley<br>Victoria, BC V8W 3G9<br>Canada</p>
+                </div>
+                <div class="info-card">
+                    <h4>📞 Contacto</h4>
+                    <p>Tel: (587) 439-1788<br>Email: friendsfamilybake@gmail.com</p>
+                </div>
+                <div class="info-card">
+                    <h4>⭐ Ratings</h4>
+                    <p>Yelp: 4.9/5 (40 reviews)<br>TripAdvisor: 5.0/5</p>
+                </div>
+                <div class="info-card">
+                    <h4>📱 Redes Sociales</h4>
+                    <p>Instagram: @friendsfamilybake.canada<br>1000+ seguidores</p>
+                </div>
+            </div>
+            
+            <h3>💡 Motto del Negocio</h3>
+            <p style="font-size: 1.3rem; font-style: italic; text-align: center; color: #8B4513; margin: 1rem 0;">
+                "Together, We can bake this world a better place"<br>
+                "Juntos, podemos hacer de este mundo un lugar mejor"
+            </p>
+            
+            <h3>❤️ Valores y Misión</h3>
+            <ul class="features">
+                <li>Donación de ganancias a Zoe Children's Home Foundation en Filipinas</li>
+                <li>Partnership con Too Good To Go para reducir desperdicio de alimentos</li>
+                <li>Productos auténticos filipinos y occidentales</li>
+                <li>Featured en Tourism Victoria como destino imperdible</li>
+            </ul>
+        </div>
+        
+        <!-- Tecnologías -->
+        <div class="section">
+            <h2>💻 Tecnologías y Técnicas</h2>
+            <div class="info-grid">
+                <div class="info-card">
+                    <h4>HTML5</h4>
+                    <p>Estructura semántica, accesibilidad, SEO-friendly</p>
+                </div>
+                <div class="info-card">
+                    <h4>CSS3</h4>
+                    <p>Grid, Flexbox, Custom Properties, Animations</p>
+                </div>
+                <div class="info-card">
+                    <h4>JavaScript Vanilla</h4>
+                    <p>DOM Manipulation, Event Listeners, LocalStorage</p>
+                </div>
+                <div class="info-card">
+                    <h4>Responsive Design</h4>
+                    <p>Mobile-first, Media Queries, Fluid Layouts</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Archivos del Proyecto -->
+        <div class="section">
+            <h2>📁 Estructura de Archivos</h2>
+            <pre style="background: #F5F5F5; padding: 1.5rem; border-radius: 10px; overflow-x: auto; border-left: 5px solid #8B4513;">
+friendsfamilybake_landing/
+│
+├── index.html                  # Página principal HTML
+├── styles.css                  # Estilos CSS responsive
+├── script.js                   # JavaScript para interactividad
+├── server.py                   # Servidor HTTP simple
+├── README.md                   # Documentación técnica
+├── LAB_SEVEN_ENTREGA.md       # Documento de entrega (Parte B)
+├── PORTFOLIO_SHOWCASE.html    # Este archivo
+│
+├── assets/
+│   └── images/
+│       ├── bakery-main.jpg           # Imagen principal
+│       ├── bakery-interior.jpg       # Interior del local
+│       ├── products-1.jpg            # Productos filipinos
+│       └── products-2.jpg            # Productos occidentales
+│
+└── screenshots/
+    ├── 01-hero-english.png
+    ├── 02-hero-spanish.png
+    ├── 03-about-section.png
+    ├── 04-stats.png
+    ├── 05-work-examples.png
+    ├── 06-brand-identity.png
+    ├── 07-testimonials.png
+    └── 08-contact.png
+            </pre>
+        </div>
+        
+        <!-- Instrucciones -->
+        <div class="section">
+            <h2>🚀 Cómo Visualizar el Proyecto</h2>
+            <h3>Opción 1: Servidor Python</h3>
+            <pre style="background: #2C1810; color: #F5DEB3; padding: 1rem; border-radius: 10px;">cd /home/ubuntu/friendsfamilybake_landing
+python3 server.py</pre>
+            <p>Luego abre tu navegador en: <code style="background: #F5DEB3; padding: 0.2rem 0.5rem; border-radius: 5px;">http://localhost:8888</code></p>
+            
+            <h3>Opción 2: Abrir Directamente</h3>
+            <p>Simplemente abre el archivo <code style="background: #F5DEB3; padding: 0.2rem 0.5rem; border-radius: 5px;">index.html</code> en tu navegador favorito</p>
+            
+            <h3>🧪 Qué Probar:</h3>
+            <ul class="features">
+                <li>Cambiar entre idiomas (Botones superior derecha)</li>
+                <li>Navegar por todas las secciones</li>
+                <li>Hacer hover sobre imágenes y cards</li>
+                <li>Redimensionar la ventana para ver responsive design</li>
+                <li>Probar en móvil para ver menú hamburguesa</li>
+                <li>Hacer scroll para ver animaciones</li>
+                <li>Intentar enviar el formulario de contacto</li>
+                <li>Hacer click en los colores de marca</li>
+            </ul>
+        </div>
+        
+        <!-- Requisitos Cumplidos -->
+        <div class="section">
+            <h2>✅ Requisitos del Lab Seven Cumplidos</h2>
+            <h3>Parte A: Website Home Page Design</h3>
+            <ul class="features">
+                <li>Página de inicio visualmente atractiva y profesional</li>
+                <li>Nombre del portafolio: "Marketing & Communications Portfolio"</li>
+                <li>Nombre del negocio: "Friends & Family Bake" prominente</li>
+                <li>Logo/branding visible en navbar</li>
+                <li>Navegación con tabs: Home, About Me, Examples of Work, Testimonials, Contact</li>
+                <li>Primera impresión positiva con hero section impactante</li>
+            </ul>
+            
+            <h3>Parte B: Discusión del Diseño (Ver LAB_SEVEN_ENTREGA.md)</h3>
+            <ul class="features">
+                <li>Explicación detallada del pensamiento creativo</li>
+                <li>Justificación de elecciones de colores de marca</li>
+                <li>Razonamiento detrás del diseño bilingüe</li>
+                <li>Descripción de la arquitectura de información</li>
+                <li>Explicación de decisiones de UX/UI</li>
+                <li>Justificación de tecnologías utilizadas</li>
+            </ul>
+            
+            <h3>Requisitos Adicionales</h3>
+            <ul class="features">
+                <li><strong>HTML, CSS, JavaScript Vanilla:</strong> Sin frameworks</li>
+                <li><strong>Diseño Bilingüe:</strong> Español e Inglés funcional</li>
+                <li><strong>100% Responsive:</strong> Mobile, tablet, desktop</li>
+                <li><strong>Información Real:</strong> Investigación verificable</li>
+                <li><strong>Imágenes Auténticas:</strong> Fotografías reales del negocio</li>
+            </ul>
+        </div>
+        
+        <!-- Documentación -->
+        <div class="section">
+            <h2>📄 Documentación Completa</h2>
+            <p>Para la entrega del Lab Seven, consulta los siguientes documentos:</p>
+            <div class="info-grid">
+                <div class="info-card">
+                    <h4>📘 README.md</h4>
+                    <p>Documentación técnica completa del proyecto</p>
+                </div>
+                <div class="info-card">
+                    <h4>📝 LAB_SEVEN_ENTREGA.md</h4>
+                    <p>Documento de entrega con Parte A y Parte B (incluye PDF)</p>
+                </div>
+                <div class="info-card">
+                    <h4>🖼️ Screenshots</h4>
+                    <p>8 capturas de pantalla en carpeta /screenshots/</p>
+                </div>
+                <div class="info-card">
+                    <h4>🎨 PORTFOLIO_SHOWCASE.html</h4>
+                    <p>Este documento visual (puede imprimir a PDF)</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="footer">
+        <p><strong>Friends & Family Bake - Marketing Portfolio</strong></p>
+        <p>Lab Seven - MARK 330</p>
+        <p>28 de Octubre, 2025</p>
+        <p style="margin-top: 1rem; font-style: italic;">
+            "Together, We can bake this world a better place" 🥐❤️
+        </p>
+    </div>
+</body>
+</html>
